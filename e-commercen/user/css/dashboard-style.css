@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:wght@700&display=swap');
+
+:root {
+    --main-bg: #080a0c;
+    --accent: #00e5ff;
+    --glass-card: rgba(255, 255, 255, 0.03);
+    --border: rgba(255, 255, 255, 0.08);
+    --text-muted: #8a8f98;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--main-bg);
+    color: #fff;
+    font-family: 'Outfit', sans-serif;
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Sidebar Navigation */
+.sidebar {
+    width: 260px;
+    background: rgba(0, 0, 0, 0.3);
+    border-right: 1px solid var(--border);
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.user-info {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.user-info img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid var(--accent);
+    padding: 3px;
+    margin-bottom: 15px;
+}
+
+.sidebar-nav {
+    list-style: none;
+    flex-grow: 1;
+}
+
+.sidebar-nav li {
+    margin-bottom: 10px;
+}
+
+.sidebar-nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    padding: 12px 20px;
+    display: block;
+    border-radius: 12px;
+    transition: 0.3s;
+    font-weight: 400;
+}
+
+.sidebar-nav a:hover, .sidebar-nav a.active {
+    background: var(--glass-card);
+    color: var(--accent);
+    border-left: 3px solid var(--accent);
+}
+
+/* Dashboard Main View */
+.dashboard-main {
+    flex: 1;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+.welcome-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.stat-card {
+    background: var(--glass-card);
+    border: 1px solid var(--border);
+    padding: 30px;
+    border-radius: 24px;
+    transition: 0.4s;
+}
+
+.stat-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-5px);
+}
+
+.stat-card h3 {
+    font-size: 14px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stat-card .value {
+    font-size: 32px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* Recent Orders Table */
+.recent-orders {
+    background: var(--glass-card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    text-align: left;
+    color: var(--text-muted);
+    font-weight: 400;
+    padding: 15px 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+td {
+    padding: 20px 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.delivered { background: rgba(0, 255, 128, 0.1); color: #00ff80; }
+.pending { background: rgba(255, 191, 0, 0.1); color: #ffbf00; }

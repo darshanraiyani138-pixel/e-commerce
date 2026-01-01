@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Panel | ELEVATE Store</title>
+    <link rel="stylesheet" href="css/dashboard-style.css">
+    <script src="https://kit.fontawesome.com/your-code.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="user-info">
+            <img src="https://i.pravatar.cc/150?img=33" alt="User">
+            <h2>Salman Ahmed</h2>
+            <p style="color: var(--accent); font-size: 12px;">Premium Member</p>
+        </div>
+
+        <ul class="sidebar-nav">
+            <li><a href="#" class="active">Overview</a></li>
+            <li><a href="my-orders.html">My Orders</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="#">Wallet</a></li>
+            <li><a href="#">Settings</a></li>
+        </ul>
+
+        <a href="index.html" style="color: #ff4d4d; text-decoration: none; padding: 20px;">Logout</a>
+    </aside>
+
+    <main class="dashboard-main">
+        <header class="welcome-header">
+            <div>
+                <h1 style="font-size: 32px;">Dashboard Overview</h1>
+                <p style="color: var(--text-muted);">Welcome back! Here's what's happening.</p>
+            </div>
+            <button style="background: var(--accent); color: #000; border: none; padding: 12px 25px; border-radius: 12px; font-weight: 600; cursor: pointer;">
+                Shop New Collection
+            </button>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Spent</h3>
+                <p class="value">$4,250.00</p>
+            </div>
+            <div class="stat-card">
+                <h3>Active Orders</h3>
+                <p class="value">03</p>
+            </div>
+            <div class="stat-card">
+                <h3>Loyalty Points</h3>
+                <p class="value">1,240</p>
+            </div>
+        </div>
+
+        <div class="recent-orders">
+            <h2>Recent Orders</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Product</th>
+                        <th>Date</th>
+                        <th>Price</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#ORD-8821</td>
+                        <td>Sonic Pro B-7</td>
+                        <td>Oct 12, 2024</td>
+                        <td>$299.00</td>
+                        <td><span class="status delivered">Delivered</span></td>
+                    </tr>
+                    <tr>
+                        <td>#ORD-7712</td>
+                        <td>Titan Smart Watch</td>
+                        <td>Oct 05, 2024</td>
+                        <td>$150.00</td>
+                        <td><span class="status pending">Processing</span></td>
+                    </tr>
+                    <tr>
+                        <td>#ORD-6609</td>
+                        <td>Cyber-Shot G7</td>
+                        <td>Sep 28, 2024</td>
+                        <td>$890.00</td>
+                        <td><span class="status delivered">Delivered</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+</body>
+</html>

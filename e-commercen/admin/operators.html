@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Admin | Team Operators</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/operators.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="admin-wrapper">
+        <nav class="sidebar">
+            <div class="brand">
+                <div class="glow-dot"></div>
+                <h2>CYBER.<span>OS</span></h2>
+            </div>
+            <ul class="menu">
+                <li><a href="admin.html"><i class="fa-solid fa-gauge-high"></i> Dashboard</a></li>
+                <li><a href="inventory.html"><i class="fa-solid fa-box-open"></i> Inventory</a></li>
+                <li class="active"><a href="#"><i class="fa-solid fa-users-gear"></i> Operators</a></li>
+                <li class="logout-link"><a href="index.html"><i class="fa-solid fa-power-off"></i> Exit</a></li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <header class="operator-header">
+                <div>
+                    <h1>System <span class="cyan-text">Operators</span></h1>
+                    <p>Manage authorized personnel and access levels.</p>
+                </div>
+                <button class="add-op-btn">+ Recruit Operator</button>
+            </header>
+
+            <div class="operators-grid">
+                
+                <div class="op-card">
+                    <div class="op-status online"></div>
+                    <div class="op-profile">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="avatar">
+                        <div class="op-info">
+                            <h3>Felix Vance</h3>
+                            <span>@head_admin</span>
+                        </div>
+                    </div>
+                    <div class="op-role admin-tag">System Admin</div>
+                    <div class="op-stats">
+                        <div class="stat"><span>Actions</span><strong>1,204</strong></div>
+                        <div class="stat"><span>Level</span><strong>99</strong></div>
+                    </div>
+                    <div class="op-actions">
+                        <button class="edit-op">Edit Permissions</button>
+                        <button class="ban-op"><i class="fa-solid fa-user-slash"></i></button>
+                    </div>
+                </div>
+
+                <div class="op-card">
+                    <div class="op-status offline"></div>
+                    <div class="op-profile">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah" alt="avatar">
+                        <div class="op-info">
+                            <h3>Sarah Connor</h3>
+                            <span>@mod_sensor</span>
+                        </div>
+                    </div>
+                    <div class="op-role mod-tag">Moderator</div>
+                    <div class="op-stats">
+                        <div class="stat"><span>Actions</span><strong>452</strong></div>
+                        <div class="stat"><span>Level</span><strong>45</strong></div>
+                    </div>
+                    <div class="op-actions">
+                        <button class="edit-op">Edit Permissions</button>
+                        <button class="ban-op"><i class="fa-solid fa-user-slash"></i></button>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>

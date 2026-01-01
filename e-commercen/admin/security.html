@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Admin | Security Terminal</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/security.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="admin-wrapper">
+        <nav class="sidebar">
+            <div class="brand">
+                <div class="glow-dot"></div>
+                <h2>CYBER.<span>OS</span></h2>
+            </div>
+            <ul class="menu">
+                <li><a href="admin.html"><i class="fa-solid fa-gauge-high"></i> Dashboard</a></li>
+                <li><a href="inventory.html"><i class="fa-solid fa-box-open"></i> Inventory</a></li>
+                <li><a href="operators.html"><i class="fa-solid fa-users-gear"></i> Operators</a></li>
+                <li><a href="analytics.html"><i class="fa-solid fa-chart-line"></i> Analytics</a></li>
+                <li class="active"><a href="security.html"><i class="fa-solid fa-shield-halved"></i> Security</a></li>
+                <li class="logout-link"><a href="../user/index.html"><i class="fa-solid fa-power-off"></i> Exit</a></li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <header class="security-header">
+                <h1>Security <span class="red-glow">Protocol</span></h1>
+                <div class="status-shield">
+                    <i class="fa-solid fa-shield-virus"></i>
+                    SYSTEM PROTECTED
+                </div>
+            </header>
+
+            <div class="security-grid">
+                <div class="card terminal-card">
+                    <div class="terminal-header">
+                        <span>Live Access Logs</span>
+                        <div class="dots"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="terminal-body">
+                        <p class="log-entry">[08:42:01] <span class="log-info">INFO:</span> New Login from IP 192.168.1.45</p>
+                        <p class="log-entry">[08:43:55] <span class="log-warn">WARN:</span> Multiple failed attempts - User ID: #4402</p>
+                        <p class="log-entry">[08:45:10] <span class="log-danger">ALERT:</span> SQL Injection attempt blocked at /api/auth</p>
+                        <p class="log-entry">[08:46:22] <span class="log-success">SUCCESS:</span> Firewall database updated.</p>
+                        <p class="log-entry">[08:48:11] <span class="log-info">INFO:</span> Port 8080 scanning initiated...</p>
+                        <p class="log-entry">[08:49:05] <span class="log-info">INFO:</span> Encryption keys rotated.</p>
+                    </div>
+                </div>
+
+                <div class="card threat-card">
+                    <h3>Threat Intensity</h3>
+                    <div class="scanner-box">
+                        <div class="scanner-line"></div>
+                        <div class="radar-circle"></div>
+                    </div>
+                    <div class="threat-level">LEVEL: <span class="low">LOW</span></div>
+                </div>
+            </div>
+
+            <div class="card table-card">
+                <h3>Blacklisted Entities</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Origin IP</th>
+                            <th>Attack Type</th>
+                            <th>Action Taken</th>
+                            <th>Time</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>103.44.12.9</td>
+                            <td>Brute Force</td>
+                            <td><span class="badge red">Permabanned</span></td>
+                            <td>2 mins ago</td>
+                        </tr>
+                        <tr>
+                            <td>198.51.100.2</td>
+                            <td>Bot Traffic</td>
+                            <td><span class="badge yellow">Blocked</span></td>
+                            <td>15 mins ago</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>

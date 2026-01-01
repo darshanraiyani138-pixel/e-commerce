@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber-Store | Access Portal</title>
+    <link rel="stylesheet" href="css/style.css"> <link rel="stylesheet" href="css/auth.css">  </head>
+<body>
+
+    <div class="auth-container">
+        <div class="auth-box" id="login-box">
+            <div class="auth-header">
+                <h2>Cyber <span style="color: var(--primary);">Login</span></h2>
+                <p>Welcome back, Operator.</p>
+            </div>
+            <form action="user-dashboard.html">
+                <div class="input-group">
+                    <label>Email ID</label>
+                    <input type="email" placeholder="Enter your email" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="auth-btn">Authorize</button>
+            </form>
+            <p class="switch-text">New here? <a href="javascript:void(0)" onclick="toggleAuth()">Create an Account</a></p>
+        </div>
+
+        <div class="auth-box" id="register-box" style="display: none;">
+            <div class="auth-header">
+                <h2>New <span style="color: var(--primary);">Account</span></h2>
+                <p>Join the Cyber network.</p>
+            </div>
+            <form action="user-dashboard.html">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="John Doe" required>
+                </div>
+                <div class="input-group">
+                    <label>Email ID</label>
+                    <input type="email" placeholder="email@cyber.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Create password" required>
+                </div>
+                <button type="submit" class="auth-btn">Register</button>
+            </form>
+            <p class="switch-text">Already a member? <a href="javascript:void(0)" onclick="toggleAuth()">Sign In</a></p>
+        </div>
+    </div>
+
+    <script>
+        function toggleAuth() {
+            const loginBox = document.getElementById('login-box');
+            const regBox = document.getElementById('register-box');
+            if (loginBox.style.display === "none") {
+                loginBox.style.display = "block";
+                regBox.style.display = "none";
+            } else {
+                loginBox.style.display = "none";
+                regBox.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>

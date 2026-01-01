@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Admin | Neural Analytics</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/analytics.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="admin-wrapper">
+        <nav class="sidebar">
+            <div class="brand">
+                <div class="glow-dot"></div>
+                <h2>CYBER.<span>OS</span></h2>
+            </div>
+            <ul class="menu">
+                <li><a href="admin.html"><i class="fa-solid fa-gauge-high"></i> Dashboard</a></li>
+                <li><a href="inventory.html"><i class="fa-solid fa-box-open"></i> Inventory</a></li>
+                <li><a href="operators.html"><i class="fa-solid fa-users-gear"></i> Operators</a></li>
+                <li class="active"><a href="analytics.html"><i class="fa-solid fa-chart-line"></i> Analytics</a></li>
+                <li class="logout-link"><a href="../user/index.html"><i class="fa-solid fa-power-off"></i> Exit</a></li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <header class="analytics-header">
+                <h1>Neural <span class="cyan-text">Analytics</span></h1>
+                <div class="time-filter">
+                    <button class="active">Real-time</button>
+                    <button>Weekly</button>
+                    <button>Monthly</button>
+                </div>
+            </header>
+
+            <div class="analytics-grid">
+                <div class="card chart-card">
+                    <h3>Target Achievement</h3>
+                    <div class="circular-progress">
+                        <div class="inner-circle">85%</div>
+                    </div>
+                    <p>Sales Target Reached</p>
+                </div>
+
+                <div class="card chart-card">
+                    <h3>Revenue Stream</h3>
+                    <div class="bar-chart">
+                        <div class="bar" style="--h: 60%;" data-day="Mon"></div>
+                        <div class="bar" style="--h: 85%;" data-day="Tue"></div>
+                        <div class="bar" style="--h: 45%;" data-day="Wed"></div>
+                        <div class="bar" style="--h: 95%;" data-day="Thu"></div>
+                        <div class="bar" style="--h: 70%;" data-day="Fri"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="performance-section">
+                <div class="card metric-card">
+                    <div class="metric-info">
+                        <span>Active Nodes</span>
+                        <h2>1,402</h2>
+                    </div>
+                    <div class="mini-graph up">↑ 12%</div>
+                </div>
+                <div class="card metric-card">
+                    <div class="metric-info">
+                        <span>Data Processed</span>
+                        <h2>42.8 TB</h2>
+                    </div>
+                    <div class="mini-graph">Stable</div>
+                </div>
+                <div class="card metric-card">
+                    <div class="metric-info">
+                        <span>Security Threats</span>
+                        <h2>0</h2>
+                    </div>
+                    <div class="mini-graph secure">Secure</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>

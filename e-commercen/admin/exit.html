@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber OS | Terminal Shutdown</title>
+    <link rel="stylesheet" href="css/exit.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <meta http-equiv="refresh" content="5;url=index.html">
+</head>
+<body>
+
+    <div class="exit-wrapper">
+        <div class="shutdown-box">
+            <div class="loader-circle"></div>
+            
+            <h1 class="glitch" data-text="TERMINATING SESSION">TERMINATING SESSION</h1>
+            
+            <div class="process-logs">
+                <p>Clearing neural cache...</p>
+                <p>Securing database tunnels...</p>
+                <p>Disconnecting Admin ID: #001...</p>
+                <p class="final-msg">Redirecting to Home in <span id="timer">5</span>s...</p>
+            </div>
+
+            <a href="index.html" class="confirm-exit">
+                <i class="fa-solid fa-power-off"></i> Confirm Disconnect
+            </a>
+        </div>
+    </div>
+
+    <script>
+        let count = 5;
+        const timerElement = document.getElementById('timer');
+        setInterval(() => {
+            count--;
+            if(count >= 0) timerElement.innerText = count;
+        }, 1000);
+    </script>
+
+</body>
+</html>

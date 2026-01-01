@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Admin | Control Center</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="admin-wrapper">
+        <nav class="sidebar">
+            <div class="brand">
+                <div class="glow-dot"></div>
+                <h2>CYBER.<span>OS</span></h2>
+            </div>
+            
+            <ul class="menu">
+                <li class="active"><a href="#"><i class="fa-solid fa-gauge-high"></i> Dashboard</a></li>
+                <li><a href="inventory.html"><i class="fa-solid fa-box-open"></i> Inventory</a></li>
+                <li><a href="operators.html"><i class="fa-solid fa-users-gear"></i> Operators</a></li>
+                <li><a href="analytics.html"><i class="fa-solid fa-chart-line"></i> Analytics</a></li>
+                <li><a href="security.html"><i class="fa-solid fa-shield-halved"></i> Security</a></li>
+                <li class="logout-link"><a href="../user/index.html"><i class="fa-solid fa-power-off"></i> Exit System</a></li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <header class="top-bar">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Scan database...">
+                </div>
+                <div class="admin-identity">
+                    <div class="notif">
+                        <i class="fa-solid fa-bell"></i>
+                        <span class="pulse"></span>
+                    </div>
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Admin" alt="avatar">
+                </div>
+            </header>
+
+            <div class="stats-grid">
+                <div class="card stat-card">
+                    <div class="card-icon cyan"><i class="fa-solid fa-microchip"></i></div>
+                    <div class="card-info">
+                        <span class="label">CPU Usage</span>
+                        <h3 class="value">42%</h3>
+                    </div>
+                </div>
+                <div class="card stat-card">
+                    <div class="card-icon purple"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="card-info">
+                        <span class="label">Daily Sales</span>
+                        <h3 class="value">$12.4k</h3>
+                    </div>
+                </div>
+                <div class="card stat-card">
+                    <div class="card-icon green"><i class="fa-solid fa-user-astronaut"></i></div>
+                    <div class="card-info">
+                        <span class="label">Live Visitors</span>
+                        <h3 class="value">1,024</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card table-card">
+                <div class="table-header">
+                    <h3>Critical System Logs</h3>
+                    <button class="view-all">Export CSV</button>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Unit ID</th>
+                            <th>Status</th>
+                            <th>Time</th>
+                            <th>Progress</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#PX-102</td>
+                            <td><span class="badge active">Operational</span></td>
+                            <td>12:04:11</td>
+                            <td class="progress-cell"><div class="bar" style="width: 80%;"></div></td>
+                        </tr>
+                        <tr>
+                            <td>#PX-098</td>
+                            <td><span class="badge warning">Scanning</span></td>
+                            <td>11:55:04</td>
+                            <td class="progress-cell"><div class="bar" style="width: 45%;"></div></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>

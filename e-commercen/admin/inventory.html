@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Admin | Inventory Management</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/inventory.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="admin-wrapper">
+        <nav class="sidebar">
+            <div class="brand">
+                <div class="glow-dot"></div>
+                <h2>CYBER.<span>OS</span></h2>
+            </div>
+            <ul class="menu">
+                <li><a href="admin.html"><i class="fa-solid fa-gauge-high"></i> Dashboard</a></li>
+                <li class="active"><a href="#"><i class="fa-solid fa-box-open"></i> Inventory</a></li>
+                <li><a href="operators.html"><i class="fa-solid fa-users-gear"></i> Operators</a></li>
+                <li class="logout-link"><a href="index.html"><i class="fa-solid fa-power-off"></i> Exit</a></li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <header class="inventory-header">
+                <div>
+                    <h1>Warehouse <span class="cyan-text">Inventory</span></h1>
+                    <p>Manage and track your futuristic gear stock.</p>
+                </div>
+                <button class="add-product-btn">+ Add New Gear</button>
+            </header>
+
+            <div class="inventory-controls">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search by Unit ID or Name...">
+                </div>
+                <div class="filter-group">
+                    <select class="cyber-select">
+                        <option>All Categories</option>
+                        <option>Wearables</option>
+                        <option>Audio</option>
+                        <option>Visual</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="card inventory-card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Product Details</th>
+                            <th>Category</th>
+                            <th>Stock Level</th>
+                            <th>Price</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="product-cell">
+                                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=50&q=80" alt="item">
+                                <div>
+                                    <strong>Sonic Pro B-7</strong>
+                                    <span>ID: #SN-9021</span>
+                                </div>
+                            </td>
+                            <td>Audio</td>
+                            <td>
+                                <div class="stock-info">
+                                    <div class="stock-bar"><div class="fill" style="width: 85%;"></div></div>
+                                    <span>42 Units</span>
+                                </div>
+                            </td>
+                            <td>$299.00</td>
+                            <td><span class="badge in-stock">In Stock</span></td>
+                            <td class="actions">
+                                <button title="Edit"><i class="fa-solid fa-pen-to-square"></i></button>
+                                <button title="Delete" class="delete-btn"><i class="fa-solid fa-trash"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="product-cell">
+                                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=50&q=80" alt="item">
+                                <div>
+                                    <strong>Obsidian Watch</strong>
+                                    <span>ID: #OW-4432</span>
+                                </div>
+                            </td>
+                            <td>Wearable</td>
+                            <td>
+                                <div class="stock-info">
+                                    <div class="stock-bar"><div class="fill warning" style="width: 15%;"></div></div>
+                                    <span>05 Units</span>
+                                </div>
+                            </td>
+                            <td>$150.00</td>
+                            <td><span class="badge low-stock">Low Stock</span></td>
+                            <td class="actions">
+                                <button><i class="fa-solid fa-pen-to-square"></i></button>
+                                <button class="delete-btn"><i class="fa-solid fa-trash"></i></button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
